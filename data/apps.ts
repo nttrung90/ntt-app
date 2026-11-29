@@ -273,7 +273,8 @@ export const apps: AppInfo[] = [
       "Light / Dark / system theme",
       "No ads, no tracking SDKs",
     ],
-    playStoreUrl: "",
+    playStoreUrl:
+      "https://play.google.com/store/apps/details?id=com.ntt.notentt",
     gradient: "from-sky-400 to-blue-600",
     hasPrivacyPolicy: true,
   },
