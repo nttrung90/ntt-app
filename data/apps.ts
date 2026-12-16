@@ -49,6 +49,8 @@ export interface AppInfo {
   iconUrl?: string;
   /** true = đã có nội dung privacy policy trong content/privacy/<slug>.md */
   hasPrivacyPolicy: boolean;
+  /** true = đã có trang hướng dẫn xóa tài khoản trong content/delete-account/<slug>.md */
+  hasAccountDeletionPage?: boolean;
 }
 
 export interface LocalizedApp extends AppInfo {
@@ -241,6 +243,7 @@ export const apps: AppInfo[] = [
       "https://play.google.com/store/apps/details?id=com.ntt.crosstest",
     gradient: "from-blue-600 to-indigo-900",
     hasPrivacyPolicy: true,
+    hasAccountDeletionPage: true,
   },
   {
     slug: "t-note",

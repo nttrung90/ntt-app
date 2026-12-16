@@ -33,6 +33,7 @@ const vi = {
     back: "Tất cả ứng dụng",
     features: "Tính năng nổi bật",
     privacyBtn: "Chính sách quyền riêng tư",
+    deleteAccountBtn: "Xóa tài khoản",
     publishedBy: "Phát hành bởi",
     contact: "Mọi thắc mắc vui lòng liên hệ",
   },
@@ -45,6 +46,17 @@ const vi = {
     metaTitle: (name: string) => `Chính sách quyền riêng tư — ${name}`,
     metaDesc: (name: string) =>
       `Chính sách quyền riêng tư của ứng dụng ${name} trên Google Play.`,
+  },
+  deleteAccount: {
+    back: "Về trang ứng dụng",
+    empty:
+      "Hướng dẫn xóa tài khoản đang được cập nhật. Vui lòng quay lại sau.",
+    app: "Ứng dụng:",
+    viewApp: "Xem giới thiệu ứng dụng",
+    privacy: "Chính sách quyền riêng tư",
+    metaTitle: (name: string) => `Xóa tài khoản — ${name}`,
+    metaDesc: (name: string) =>
+      `Hướng dẫn yêu cầu xóa tài khoản và dữ liệu cá nhân của ứng dụng ${name}.`,
   },
   footer: { contact: "Liên hệ", rights: "Mọi quyền được bảo lưu." },
   notFound: {
@@ -88,6 +100,7 @@ const en: typeof vi = {
     back: "All apps",
     features: "Key features",
     privacyBtn: "Privacy Policy",
+    deleteAccountBtn: "Delete account",
     publishedBy: "Published by",
     contact: "For inquiries, please contact",
   },
@@ -98,6 +111,16 @@ const en: typeof vi = {
     viewApp: "View app details",
     metaTitle: (name: string) => `Privacy Policy — ${name}`,
     metaDesc: (name: string) => `Privacy policy of the ${name} app on Google Play.`,
+  },
+  deleteAccount: {
+    back: "Back to app page",
+    empty: "The account deletion guide is being updated. Please check back later.",
+    app: "App:",
+    viewApp: "View app details",
+    privacy: "Privacy Policy",
+    metaTitle: (name: string) => `Delete account — ${name}`,
+    metaDesc: (name: string) =>
+      `How to request deletion of your ${name} account and personal data.`,
   },
   footer: { contact: "Contact", rights: "All rights reserved." },
   notFound: {

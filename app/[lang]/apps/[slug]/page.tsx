@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowLeft, CheckCircle2, ShieldCheck } from "lucide-react";
+import { ArrowLeft, CheckCircle2, ShieldCheck, Trash2 } from "lucide-react";
 import { apps, getApp, isLang, LANGS, localizeApp, siteConfig } from "@/data/apps";
 import { strings } from "@/data/i18n";
 import { AppIcon, PlayButton } from "@/components/app-ui";
@@ -82,6 +82,14 @@ export default async function AppDetailPage({
         >
           <ShieldCheck size={16} /> {t.detail.privacyBtn}
         </Link>
+        {app.hasAccountDeletionPage && (
+          <Link
+            href={`/${lang}/delete-account/${l.slug}`}
+            className="inline-flex items-center gap-1.5 rounded-full border border-black/15 px-5 py-3 text-sm font-bold text-neutral-700 transition hover:bg-neutral-50"
+          >
+            <Trash2 size={16} /> {t.detail.deleteAccountBtn}
+          </Link>
+        )}
       </div>
 
       <p className="mt-10 border-t border-black/10 pt-6 text-xs text-neutral-400">
