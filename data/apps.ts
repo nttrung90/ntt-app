@@ -312,7 +312,8 @@ export const apps: AppInfo[] = [
       "Export notes to Notion, Obsidian, Anki and more",
       "No ads, no tracking",
     ],
-    playStoreUrl: "",
+    playStoreUrl:
+      "https://play.google.com/store/apps/details?id=com.ntt.tebook",
     gradient: "from-orange-500 to-amber-500",
     hasPrivacyPolicy: true,
   },
@@ -347,9 +348,8 @@ export const apps: AppInfo[] = [
       "Advanced readings via Root/Shizuku (optional)",
       "100% on-device — no Internet, no ads, no tracking",
     ],
-    playStoreUrl: "",
-    statusLabel: "Đang thử nghiệm",
-    statusLabelEn: "In testing",
+    playStoreUrl:
+      "https://play.google.com/store/apps/details?id=com.ntt.tbattery",
     gradient: "from-emerald-500 to-green-700",
     hasPrivacyPolicy: true,
   },
